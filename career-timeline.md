@@ -1,5 +1,21 @@
 # Career Timeline
 
+## 2026–present · Achter Autohaus Software GmbH
+
+**Head of Platform Operations & Internal IT** (since December 2026), before that DevOps and platform engineering
+
+- Lead a small team for platform operations and internal IT, with technical and people responsibility.
+- Run and develop a multi-tenant SaaS platform on Kubernetes (GKE) with OpenTofu and GitLab CI/CD.
+- Built an isolated CI cluster with unprivileged builds, keyless cloud access, scanning, and immutable images.
+- Built encrypted database backups with retention locks, and central logging and alerting across cloud and servers.
+- Technical counterpart for external security and IT partners.
+
+Relevant pages:
+
+- [Cloud Platform & DevSecOps](case-studies/cloud-platform-devsecops.md)
+- [Platform & DevOps](role-profiles/platform-devops.md)
+- [Technical Leadership](role-profiles/technical-leadership.md)
+
 ## 2023–2026 · SJT SOLUTIONS
 
 **Platform Engineering, Full Stack Development, MSP Operations, Head of IT**
@@ -8,7 +24,7 @@
 - Worked on Docker service platforms, Ansible automation, Linux operations, Veeam/MSP infrastructure, SIEM, and monitoring.
 - Used AI-assisted engineering workflows daily across OpenAI/ChatGPT/Codex, Claude, Gemini, and GitHub Copilot; since early 2026 also agentic coding for repository-level exploration, implementation support, review, and documentation.
 - Took technical ownership in a datacenter migration context.
-- Since 2025, technical leadership for a small internal IT team while staying hands-on.
+- From 2025, technical leadership for a small internal IT team while staying hands-on.
 
 Relevant pages:
 

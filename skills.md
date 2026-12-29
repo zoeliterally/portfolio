@@ -6,7 +6,7 @@
 | --- | --- |
 | Java | Spring Boot, REST APIs, OpenAPI, Maven, Gradle |
 | Python | FastAPI, Flask, SQLAlchemy, Pydantic, Alembic, pytest |
-| Go | CLIs, agents, Cobra-style tooling, cross-platform builds |
+| Go | CLIs, agents, backup and scheduling services, Cobra-style tooling, cross-platform builds |
 | Databases | PostgreSQL, MariaDB, SQLite, MySQL, SQL-heavy legacy work |
 | Search | Elasticsearch, Apache Tika, metadata and full-text indexing |
 
@@ -14,10 +14,12 @@
 
 | Area | Technologies |
 | --- | --- |
-| Containers | Docker, Docker Compose, Traefik, service health checks |
-| Automation | Ansible, Bash, PowerShell, Git-based operations |
-| CI/CD | GitLab CI/CD, container builds, test automation |
-| Monitoring | Checkmk Distributed/MSP, Wazuh, host and service-level checks, customer/reseller monitoring workflows |
+| Kubernetes | GKE, multi-tenant workloads, staged rollouts, autoscaling, network policies, CloudNativePG |
+| Cloud | Google Cloud, AWS, workload identity federation, object storage |
+| Containers | Docker, Docker Compose, BuildKit, distroless and non-root images, Traefik, Caddy |
+| Automation | OpenTofu, Nix, Ansible, Bash, PowerShell, Git-based operations |
+| CI/CD | GitLab CI/CD, isolated runners, immutable container images, test automation |
+| Monitoring | OpenTelemetry, cloud logging and alerting, Checkmk Distributed/MSP, Wazuh, host and service-level checks, customer/reseller monitoring workflows |
 | Infrastructure | Linux, Windows Server contexts, VMware, Hetzner Dedicated/Cloud, bare-metal operations |
 
 ## AI-assisted Engineering
@@ -33,8 +35,9 @@
 
 | Area | Technologies |
 | --- | --- |
-| Identity | Microsoft Entra ID, OAuth2/OIDC, RBAC |
-| Backup | Veeam service-provider operations, repository servers, restore workflows |
+| Identity | Microsoft Entra ID, Keycloak, OAuth2/OIDC, RBAC, keyless service authentication |
+| Supply chain | Secret scanning, image scanning with Trivy, SBOMs, pinned digests |
+| Backup | Encrypted streaming backups with age, S3 Object Lock, restore tests, Veeam service-provider operations, repository servers, restore workflows |
 | Security operations | Hardening, firewall workflows, SIEM rollout, agent deployment |
 | Documentation | Markdown, MkDocs-style technical docs, runbooks, migration notes |
 

@@ -4,6 +4,7 @@ Selected public case studies. They are intentionally anonymized and focus on res
 
 | Case Study | What it shows |
 | --- | --- |
+| [Cloud Platform & DevSecOps](cloud-platform-devsecops.md) | Kubernetes, OpenTofu, CI/CD, encrypted backups, supply chain security |
 | [Platform Automation & IaC](platform-automation.md) | Infrastructure automation, Docker platform work, repeatable operations |
 | [Datacenter Migration & Backup Platform](datacenter-backup-platform.md) | MSP infrastructure, Veeam, migration ownership, backup platform operations |
 | [Internal Tooling & APIs](internal-tooling.md) | Java/Python/Go applications, identity, APIs, operational workflows |

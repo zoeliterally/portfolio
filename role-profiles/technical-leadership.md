@@ -6,15 +6,18 @@ I lead best when leadership stays close to the work: prioritizing tickets, mento
 
 ## Relevant Strengths
 
-- Technical leadership for a small internal IT team.
+- Leading a small team for platform operations and internal IT since December 2026, with technical and people responsibility.
+- Before that, technical leadership for an internal IT team at a managed-service provider.
+- Selecting and coordinating external IT and security partners.
 - Mentoring apprentices and reviewing technical work.
 - Ticket prioritization, handover discipline, recurring calls, and coordination around maintenance windows.
 - Project ownership across infrastructure migration, platform work, automation, and internal tooling.
-- Clear boundary: hands-on technical leadership and team coordination, not inflated budget or sales ownership.
+- Clear boundary: hands-on technical and team leadership, not inflated budget or sales ownership.
 - AI-assisted workflows for documentation, ticket clarity, mentoring material, review preparation, and structured decision support.
 
 ## Representative Work
 
+- [Cloud Platform & DevSecOps](../case-studies/cloud-platform-devsecops.md)
 - [Datacenter Migration & Backup Platform](../case-studies/datacenter-backup-platform.md)
 - [Platform Automation & IaC](../case-studies/platform-automation.md)
 - [Internal Tooling & APIs](../case-studies/internal-tooling.md)
